@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: gerbil-font;
+  src: url("../public/gerbil-font/gerbil.otf");
+}
+
+* {
+  font-family: gerbil-font;
+}
